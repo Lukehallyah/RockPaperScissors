@@ -1,3 +1,12 @@
+const rock=document.querySelector(".rock");
+const paper=document.querySelector(".paper");
+const scissors=document.querySelector(".scissors");
+
+//getComputerChoice can stay. It's logic is sound
+
+
+
+
 function getComputerChoice(){
   let result= Math.random();
   if (result<0.34){
@@ -10,6 +19,10 @@ function getComputerChoice(){
     return "scissors"
   }
 }
+
+//getHumanChoice is going to have to change. No need for a window when you have buttons.
+
+
 
 
 function getHumanChoice(){
