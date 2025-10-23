@@ -1,7 +1,3 @@
-const rock=document.querySelector(".rock");
-const paper=document.querySelector(".paper");
-const scissors=document.querySelector(".scissors");
-
 //getComputerChoice can stay. It's logic is sound
 
 
@@ -22,20 +18,51 @@ function getComputerChoice(){
 
 //getHumanChoice is going to have to change. No need for a window when you have buttons.
 
+const rock=document.querySelector(".rock");
+const paper=document.querySelector(".paper");
+const scissors=document.querySelector(".scissors");
 
 
 
-function getHumanChoice(){
-   let result=window.prompt("Choose rock, paper, or scissors");
-  return result
-}
+
+ 
+rock.addEventListener('click', (e)=>{
+                          let humanChoice='rock';
+                          let computerChoice=getComputerChoice();
+                          console.log(playRound(humanChoice,computerChoice));
+                          console.log("You", humanScore, "Computer", computerScore);
+});
+
+
+paper.addEventListener('click', (e)=>{
+                          let humanChoice='paper';
+                          let computerChoice=getComputerChoice();
+                          console.log(playRound(humanChoice,computerChoice));
+                          console.log("You", humanScore, "Computer", computerScore);
+});
+
+
+
+scissors.addEventListener('click', (e)=>{
+                          let humanChoice='scissors';
+                          let computerChoice=getComputerChoice();
+                          console.log(playRound(humanChoice,computerChoice));
+                          console.log("You", humanScore, "Computer", computerScore);
+});
+
+
+
+
+
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 let humanScore=0;
 let computerScore=0;
 
 
 function playRound(humanChoice,computerChoice){
-  humanChoice=humanChoice.toLowerCase();
  
   if (humanChoice===computerChoice){
       return "Whoa it's a tie!"
@@ -49,12 +76,8 @@ function playRound(humanChoice,computerChoice){
     computerScore++;
     return "You lose sucka!"
   }
-}
-for(let i=0; i<5; i++){
-   let humanChoice=getHumanChoice();
-   let computerChoice=getComputerChoice();
-   console.log(playRound(humanChoice,computerChoice));
-   console.log("You", humanScore, "Computer", computerScore);
+};
 
 
-}
+
+
