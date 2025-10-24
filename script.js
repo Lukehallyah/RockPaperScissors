@@ -1,4 +1,4 @@
-//getComputerChoice can stay. It's logic is sound
+
 
 
 
@@ -16,7 +16,7 @@ function getComputerChoice(){
   }
 }
 
-//getHumanChoice is going to have to change. No need for a window when you have buttons.
+/////////////////////////////////////////////////////////////////////////////////////////////
 
 const rock=document.querySelector(".rock");
 const paper=document.querySelector(".paper");
@@ -27,26 +27,41 @@ const scissors=document.querySelector(".scissors");
 
  
 rock.addEventListener('click', (e)=>{
+                          if(computerScore===5){results.textContent="The Computer Wins!"}
+                          if(humanScore===5){results.textContent="You Win!"};
+                          if(humanScore===5||computerScore===5)return;                          
                           let humanChoice='rock';
-                          let computerChoice=getComputerChoice();
+                          let computerChoice=getComputerChoice();                        
                           console.log(playRound(humanChoice,computerChoice));
+                          pScore.textContent=humanScore;
+                          cScore.textContent=computerScore;
                           console.log("You", humanScore, "Computer", computerScore);
 });
 
 
 paper.addEventListener('click', (e)=>{
+                          if(computerScore===5){results.textContent="The Computer Wins!"}
+                          if(humanScore===5){results.textContent="You Win!"};
+                          if(humanScore===5||computerScore===5)return;
                           let humanChoice='paper';
-                          let computerChoice=getComputerChoice();
+                          let computerChoice=getComputerChoice();                          
                           console.log(playRound(humanChoice,computerChoice));
+                          pScore.textContent=humanScore;
+                          cScore.textContent=computerScore;
                           console.log("You", humanScore, "Computer", computerScore);
 });
 
 
 
 scissors.addEventListener('click', (e)=>{
+                          if(computerScore===5){results.textContent="The Computer Wins!"};
+                          if(humanScore===5){results.textContent="You Win!"};
+                          if(humanScore===5||computerScore===5)return;                          
                           let humanChoice='scissors';
-                          let computerChoice=getComputerChoice();
+                          let computerChoice=getComputerChoice();                          
                           console.log(playRound(humanChoice,computerChoice));
+                          pScore.textContent=humanScore;
+                          cScore.textContent=computerScore;
                           console.log("You", humanScore, "Computer", computerScore);
 });
 
@@ -78,6 +93,9 @@ function playRound(humanChoice,computerChoice){
   }
 };
 
-
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+const pScore=document.querySelector('.pScore');
+const cScore= document.querySelector('.cScore');
+const results = document.querySelector('.results');
 
 
