@@ -14,23 +14,61 @@ body{
 
 
 main{
+    background: linear-gradient(rgb(200, 200, 241), rgb(179, 179, 236), rgb(138, 138, 226), rgb(113, 113, 235), rgb(87, 87, 226));
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     flex-direction: column;
     width: 500px;
     height:500px;
     border: 2px solid black;
+    
+}
+
+.title{
+    text-decoration: underline;
 }
 
 .buttonBox{
     border: 2px solid black;
+    width: 60%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
 }
 
 .scoreBox{
+    background-color: white;
     border: 2px solid black;
     display: flex;
+    justify-content: space-between;
     gap: 20px;
     text-align: center;
     padding: 10px;
+    width: 80%;
+    margin-bottom: 2.5rem;
+}
+
+.pScoreBox{
+    border: 2px solid black;
+    padding: 10px;
+    background-color: lightskyblue;
+    
+}
+
+.cScoreBox{
+    border: 2px solid black;
+    padding: 10px;
+    background-color: lightskyblue;
+
+}
+
+.resultsBox{
+    border: 2px solid black;
+    padding: 10px;
+    text-wrap: wrap;
+    background-color: lightskyblue;
+
 }
