@@ -4,18 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <button class="rock">Rock</button>
-    <button class="paper">Paper</button>
-    <button class="scissors">Scissors</button>
-
-    <div class="scorebox">
-        <div class="pScore"></div>
-        <div class="cScore"></div>
-        <div class="results"></div>
+    
+  <main>
+    <div class="title">
+        <h1>Rock-Paper-Scissors</h1>
     </div>
+    <div class="buttonBox">
+        <button class="rock">Rock</button>
+        <button class="paper">Paper</button>
+        <button class="scissors">Scissors</button>
+    </div>
+    <div class="scoreBox">
+        <div class="pScoreBox">
+            <h3>Player</h3>
+            <div class="pScore"></div>
+        </div>
 
+        <div class="cSchoreBox">
+            <h3>Computer</h3>
+            <div class="cScore"></div>
+        </div>
+        
+        <div class="resultsBox">
+            <h3>Results</h3>
+            <div class="results"></div>
+        </div>
+    </div>
+  </main>
 
 
     <script src="script.js" defer></script>

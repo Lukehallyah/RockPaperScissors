@@ -1,0 +1,36 @@
+html{
+    font-size: 16px;
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 500px;
+    height:500px;
+    border: 2px solid black;
+}
+
+.buttonBox{
+    border: 2px solid black;
+}
+
+.scoreBox{
+    border: 2px solid black;
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    padding: 10px;
+}

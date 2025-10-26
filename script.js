@@ -34,7 +34,7 @@ rock.addEventListener('click', (e)=>{
                           pScore.textContent=humanScore;
                           cScore.textContent=computerScore;
                           console.log("You", humanScore, "Computer", computerScore);
-                          if(computerScore===5){results.textContent="The Computer Wins!"}
+                          if(computerScore===5){results.textContent="Clanker Wins!"}
                           if(humanScore===5){results.textContent="You Win!"};
                           if(humanScore===5||computerScore===5)return;     
 });
